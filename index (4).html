@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clube dos Tenistas da Bahia - CTB</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <img src="ctb.png" alt="Logo CTB" class="logo">
+            <h1>CLUBE DOS TENISTAS DA BAHIA</h1>
+        </div>
+    </header>
+
+    <section class="donation-section" data-aos="fade-up">
+        <div class="donation-container">
+            <div class="qrcode-container">
+                <img src="qrcode.jpg" alt="QR Code para Doação" class="zoomable-image">
+                <p class="donation-text">DOE AGORA</p>
+            </div>
+            <div class="donation-info">
+                <div class="mercado-pago-text">CHAVE PIX (CNPJ)</div>
+                <div class="bank-info-text">23.146.328/0001-16</div>
+            </div>
+        </div>
+    </section>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home" class="active" onclick="showPage('home', this)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                Início
+            </a></li>
+            <li><a href="#historico" onclick="showPage('historico', this)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                Histórico
+            </a></li>
+            <li><a href="#projetos" onclick="showPage('projetos', this)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                Projetos
+            </a></li>
+            <li><a href="#executados" onclick="showPage('executados', this)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                Executados
+            </a></li>
+            <li><a href="#fotos" onclick="showPage('fotos', this)">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                Fotos
+            </a></li>
+        </ul>
+    </nav>
+    
+    <main class="main-content">
+        <div class="content-area">
+            
+            <div id="home" class="page active">
+                <section class="content-box video-container" data-aos="fade-up">
+                    <h2 class="section-title">Plataforma ON ESG</h2>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/71qOy2UQ0_0?autoplay=1&mute=1&loop=1&playlist=71qOy2UQ0_0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </section>
+                <section class="podcast-section" data-aos="fade-up" data-aos-delay="200">
+                     <h2 class="section-title">🎙️ CTB Podcast</h2>
+                     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/3Vo6b2cAijYwpsfWJREAk8?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </section>
+            </div>
+
+            <div id="historico" class="page">
+                <section class="content-box" data-aos="fade-up">
+                    <h2>Histórico e Atuação do CTB</h2>
+                    <h3>Fundação e Missão</h3>
+                    <p>Fundado em Salvador, o <strong>Clube dos Tenistas da Bahia (CTB)</strong> nasceu da paixão pelo esporte e da crença em seu poder de transformação social...</p>
+                    <h3>Principais Pilares de Atuação</h3>
+                    <ul>
+                        <li><strong>Inclusão Social:</strong> Levar o esporte a comunidades e grupos vulneráveis...</li>
+                        <li><strong>Educação através do Esporte:</strong> Integrar a prática esportiva ao ambiente escolar...</li>
+                        <li><strong>Fomento ao Esporte:</strong> Utilizar a Lei de Incentivo ao Esporte como principal ferramenta...</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <h3>Visão Estratégica</h3>
+                        <p>"Ser uma entidade de referência nacional na gestão de projetos esportivos inclusivos, reconhecida pela excelência, transparência e pelo impacto social positivo..."</p>
+                    </div>
+                    <h3>Legado e Futuro</h3>
+                    <p>Ao longo de sua trajetória, o CTB já impactou a vida de centenas de jovens... O foco para o futuro é expandir ainda mais o alcance de suas ações...</p>
+                </section>
+            </div>
+
+            <div id="projetos" class="page">
+                <section class="content-box" data-aos="fade-up">
+                    <h2 class="section-title">Projetos em Captação</h2>
+                    <p>Apoie nossas iniciativas e ajude a transformar vidas através do esporte. Conheça nossos projetos e saiba como sua empresa pode se beneficiar das leis de incentivo fiscal.</p>
+                    <div class="button-group">
+                        <a href="https://ctb-tm.github.io/lie-salvador/" target="_blank" class="btn btn-primary">Acessar Projeto</a>
+                        <a href="https://ctb-tm.github.io/capta-ctb/infografico.html" target="_blank" class="btn btn-secondary">Como Captar</a>
+                        <a href="https://ctb-tm.github.io/liefederal/" target="_blank" class="btn btn-secondary">LIE Federal</a>
+                    </div>
+                </section>
+                <section class="content-box video-container" data-aos="fade-up" data-aos-delay="200">
+                    <h2 class="section-title">Projetos Esportivos Sociais</h2>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ZABbYZ8X304?mute=1" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </section>
+                 <section id="fundos" class="content-box fundos-section" data-aos="fade-up" data-aos-delay="300">
+                    <h2 class="section-title">Fundos de Investimento Social CTB</h2>
+                    <p>Participe ativamente do nosso crescimento e deixe um legado. Nossos fundos são direcionados para áreas estratégicas que garantem a sustentabilidade e a expansão do nosso impacto.</p>
+                    <div class="fundos-grid">
+                        <article class="fundo-card">
+                            <div class="fundo-icon">🌱</div>
+                            <h3>Fundo Semente</h3>
+                            <p>Apoio direto para a iniciação esportiva em novas comunidades. Custeia a compra de materiais básicos como raquetes, bolas e redes.</p>
+                        </article>
+                        <article class="fundo-card">
+                            <div class="fundo-icon">🚀</div>
+                            <h3>Fundo Crescimento</h3>
+                            <p>Investimento na formação de atletas e na participação em competições estaduais e nacionais. Cobre custos de viagens, inscrições e treinamentos.</p>
+                        </article>
+                        <article class="fundo-card">
+                            <div class="fundo-icon">🏛️</div>
+                            <h3>Fundo Legado</h3>
+                            <p>Recursos para a melhoria da infraestrutura e criação de centros de treinamento. Garante a perpetuidade do nosso trabalho para futuras gerações.</p>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <div id="executados" class="page">
+                <section class="content-box" data-aos="fade-up">
+                    <h2 class="section-title">Projetos de Sucesso</h2>
+                    <div class="project-item">
+                        <img src="educar.jpg" alt="Educar com Tênis de Mesa">
+                        <div class="project-content">
+                            <h3>Educar com Tênis de Mesa</h3>
+                            <a href="https://www.instagram.com/educarcomtenisdemesa/" target="_blank" class="btn-social instagram">Ver no Instagram</a>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <img src="estudar.jpg" alt="Estudar na Bahia com Tênis de Mesa">
+                        <div class="project-content">
+                            <h3>Estudar na Bahia com Tênis de Mesa</h3>
+                            <a href="https://www.instagram.com/estudarnabahiatenisdemesa_cam/" target="_blank" class="btn-social instagram">Ver no Instagram</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="fotos" class="page">
+                <section class="content-box" data-aos="fade-up">
+                    <h2 class="section-title">Galeria de Momentos</h2>
+                    <div class="photo-gallery">
+                        <div class="photo-item"><img src="ctb1.jpg" alt="CTB Foto 1" data-index="0"></div>
+                        <div class="photo-item"><img src="ctb2.jpg" alt="CTB Foto 2" data-index="1"></div>
+                        <div class="photo-item"><img src="ctb3.jpg" alt="CTB Foto 3" data-index="2"></div>
+                        <div class="photo-item"><img src="ctb4.jpg" alt="CTB Foto 4" data-index="3"></div>
+                        <div class="photo-item"><img src="ctb5.jpg" alt="CTB Foto 5" data-index="4"></div>
+                        <div class="photo-item"><img src="ctb6.jpg" alt="CTB Foto 6" data-index="5"></div>
+                        <div class="photo-item"><img src="ctb7.jpg" alt="CTB Foto 7" data-index="6"></div>
+                        <div class="photo-item"><img src="ctb8.jpg" alt="CTB Foto 8" data-index="7"></div>
+                        <div class="photo-item"><img src="ctb9.jpg" alt="CTB Foto 9" data-index="8"></div>
+                        <div class="photo-item"><img src="ctb10.jpg" alt="CTB Foto 10" data-index="9"></div>
+                        <div class="photo-item"><img src="ctb11.jpg" alt="CTB Foto 11" data-index="10"></div>
+                        <div class="photo-item"><img src="ctb12.jpg" alt="CTB Foto 12" data-index="11"></div>
+                        <div class="photo-item"><img src="ctb13.jpg" alt="CTB Foto 13" data-index="12"></div>
+                        <div class="photo-item"><img src="ctb14.jpg" alt="CTB Foto 14" data-index="13"></div>
+                        <div class="photo-item"><img src="ctb15.jpg" alt="CTB Foto 15" data-index="14"></div>
+                        <div class="photo-item"><img src="ctb16.jpg" alt="CTB Foto 16" data-index="15"></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    
+    <div id="lightbox-overlay">
+        <img id="lightbox-img" src="">
+        <button id="lightbox-prev" aria-label="Foto anterior">‹</button>
+        <button id="lightbox-next" aria-label="Próxima foto">›</button>
+        <button id="lightbox-close" aria-label="Fechar galeria">×</button>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h4>Clube dos Tenistas da Bahia</h4>
+                <p><strong>CNPJ:</strong> 23.146.328/0001-16</p>
+                <p>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <a href="mailto:paulo@ctb-ba.com.br">paulo@ctb-ba.com.br</a>
+                </p>
+                <p>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <a href="https://wa.me/5571985304903" target="_blank">71-98530-4903</a>
+                </p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/company/clubedostenistasdabahia/" target="_blank" class="linkedin-link" rel="noopener noreferrer">
+                    <img src="ctblinkedin.jpg" alt="CTB LinkedIn">
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
